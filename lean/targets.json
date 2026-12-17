@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-072102-B37A-UniformFactorialAsymptoticForLabelledLatinRectangles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5225f7f88ed506e8fa92d64eaf476625b435903673ced16a3a3ac1234bc8ad94",
+      "source": {
+        "revision": "350957e72fda68a8be71089964ed866d4def2236",
+        "path": "README.md",
+        "sha256": "9a55c58fe10c684773e1b6498956d6c2fbbca5d3c4d0b084570a3c3428b88be4",
+        "authors": [
+          "Daniel Alex Mineev",
+          "Devin"
+        ],
+        "locator": "Mineev and Devin, Resolving Erdős Problem 725, fixed December 2026 version. Theorem 1.1, Corollary 1.2 and Remark 1.3 on pp. 2–3, with the equivalent formal statement and its provenance in Section 12.",
+        "prior_credit": "T. F. Bloom is credited for the catalog wording. Paul Erdős’s 1981 account reports earlier rectangle estimates and identifies the square endpoint. Godsil and McKay gave a narrower-range asymptotic, and Eric Li covered all sublinear heights. Dilan Steven Mejia independently proved an asymptotically equivalent formula for heights bounded by a fixed fraction of the width strictly below one, using permanent estimates and exchangeable pairs. Mineev and Devin give the full-height written result using switching identities, spectral estimates, and a near-square argument combining duality with Liebenau and Wormald’s regular bipartite graph enumeration. The paper credits Devin agents with producing the proof, Lean formalization and manuscript under Mineev’s direction. The public Lean theorem uses the labelled count from the Formal Conjectures authors. Mejia’s 28 November 2026 preprint proposed the same leading constant in the Latin-square asymptotic as part of its decoupling criterion. Mineev and Devin proved this endpoint in Corollary 1.2 along with the uniform count."
+      },
+      "reading": {
+        "en": {
+          "statement": "Erdős Problem 725 asks for an asymptotic formula for the number of $k\\times n$ Latin rectangles. Let $L(k,n)$ be the number of labelled $k\\times n$ Latin rectangles. For $n\\ge 1$ and $0\\le k\\le n$, put\n\n$$\n\\begin{aligned}\n\\Phi(k,n)&=(n!)^k\\left(\\frac{n!}{(n-k)!}\\right)^{2n}\n  \\frac{((n-k)n)!}{(n^2)!}\\exp\\!\\left(-\\frac{k}{2}+\\frac{k}{3n}\\right),\\\\\nF(k,n)&=\\begin{cases}\n  \\Phi(k,n), & 0\\le k<n,\\\\\n  \\Phi(n-1,n), & k=n.\n\\end{cases}\n\\end{aligned}\n$$\n\nShow that for every sequence of natural-number heights $k(n)\\le n$, the ratio $L(k(n),n)/F(k(n),n)$ tends to $1$ as $n\\to\\infty$. Equivalently, the relative error tends to zero uniformly over all heights, including the square endpoint.",
+          "title": "Uniform factorial asymptotic for labelled Latin rectangles at every height",
+          "value": "The explicit comparison function fixes all factors of the count up to a relative error tending uniformly to zero over every allowable height. Its square branch records the constant factor forced by the unique last row."
+        },
+        "zh": {
+          "statement": "Erdős 问题第 725 题要求给出 $k\\times n$ 拉丁矩形数目的渐近公式。记 $L(k,n)$ 为有标号的 $k\\times n$ 拉丁矩形的数目。对 $n\\ge 1$ 和 $0\\le k\\le n$，定义\n\n$$\n\\begin{aligned}\n\\Phi(k,n)&=(n!)^k\\left(\\frac{n!}{(n-k)!}\\right)^{2n}\n  \\frac{((n-k)n)!}{(n^2)!}\\exp\\!\\left(-\\frac{k}{2}+\\frac{k}{3n}\\right),\\\\\nF(k,n)&=\\begin{cases}\n  \\Phi(k,n), & 0\\le k<n,\\\\\n  \\Phi(n-1,n), & k=n.\n\\end{cases}\n\\end{aligned}\n$$\n\n证明对任意满足 $k(n)\\le n$ 的自然数行数序列，当 $n\\to\\infty$ 时，$L(k(n),n)/F(k(n),n)$ 趋于 $1$。等价地，相对误差在全部允许的行数上一致趋于零，其中包括拉丁方的端点。",
+          "title": "有标号拉丁矩形计数在全部行数上的统一阶乘渐近式",
+          "value": "该显式比较函数确定计数的各个因子，使相对误差在所有允许的行数上一致趋于零。方阵分支保留由唯一补行决定的常数因子。"
+        }
+      }
+    }
+  }
 }
